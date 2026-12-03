@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beranda — P.AN</title>
+    <link rel="stylesheet" href="assets/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+</head>
+
+<body>
+    <div id="header-placeholder"></div>
+
+    <!-- HERO SECTION -->
+    <header class="hero">
+        <!-- Bintang Wireframe Mengambang -->
+        <svg class="floating-star star-tl" viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="1.5">
+            <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+        </svg>
+        <svg class="floating-star star-tr" viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="1.5">
+            <path d="M12 1L14.5 9.5L23 12L14.5 14.5L12 23L9.5 14.5L1 12L9.5 9.5L12 1Z" />
+        </svg>
+        <svg class="floating-star star-bl" viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="1.5">
+            <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+        </svg>
+
+        <div class="hero-inner">
+            <!-- KOLOM KIRI: TITLE, SUBTITLE & TOMBOL AKSI -->
+            <div class="hero-text">
+                <div class="hero-title-wrap">
+                    <svg class="star-sparkle" viewBox="0 0 24 24" fill="#0a0a0a">
+                        <path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2L12 0Z" />
+                    </svg>
+                    <h1 class="hero-title">Putri Aryani</h1>
+                    <svg class="star-sparkle" viewBox="0 0 24 24" fill="#0a0a0a">
+                        <path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2L12 0Z" />
+                    </svg>
+                </div>
+        
+                <p class="hero-subtitle">
+                    Saya Putri Aryani, mahasiswa Teknik Informatika yang sedang mendalami bidang Web dan Game Development dengan
+                    belajar langsung membuat proyek sederhana
+                </p>
+        
+                <div class="hero-actions">
+                    <a href="#projek" class="btn btn-primary">Lihat Projek <i class="fa-solid fa-arrow-down"></i></a>
+                    <a href="contact.html" class="btn btn-secondary">Hubungi Saya <i class="fa-regular fa-comment-dots"></i></a>
+                </div>
+            </div>
+        
+            <!-- KOLOM KANAN: FOTO LINGKARAN -->
+            <div class="hero-avatar-wrap">
+                <img src="assets/profile-beranda.png" alt="Foto Putri Aryani" class="hero-avatar" />
+            </div>
+        </div>
+    </header>
+
+    <!-- MARQUEE DIVIDER -->
+    <div class="marquee-strip">
+        <div class="marquee-track">
+            <div class="marquee-group">
+                <span>DAYDREAM</span><span>✦</span>
+                <span>NIGHT LOVER</span><span>✦</span>
+                <span>WILD</span><span>✦</span>
+                <span>PORTFOLIO 2026</span><span>✦</span>
+                <span>DAYDREAM</span><span>✦</span>
+                <span>NIGHT LOVER</span><span>✦</span>
+                <span>WILD</span><span>✦</span>
+                <span>PORTFOLIO 2026</span><span>✦</span>
+            </div>
+            <div class="marquee-group" aria-hidden="true">
+                <span>DAYDREAM</span><span>✦</span>
+                <span>NIGHT LOVER</span><span>✦</span>
+                <span>WILD</span><span>✦</span>
+                <span>PORTFOLIO 2026</span><span>✦</span>
+                <span>DAYDREAM</span><span>✦</span>
+                <span>NIGHT LOVER</span><span>✦</span>
+                <span>WILD</span><span>✦</span>
+                <span>PORTFOLIO 2026</span><span>✦</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTION PROJEK -->
+    <main id="projek" class="container">
+        <div class="section-head">
+            <h2>Projek Pilihan</h2>
+            <span>[01 — 03]</span>
+        </div>
+
+        <div class="project-grid">
+            <!-- KARTU PROJEK 1 -->
+            <article class="card-brutal project-card">
+                <div class="card-header-bar">
+                    <span><i class="fa-solid fa-gamepad"></i> GAME_BILLIARD.EXE</span>
+                    <div class="window-dots"><span></span><span></span><span></span></div>
+                </div>
+                <div class="img-placeholder">
+                    <img src="assets/Screenshot-game-billiard.png" alt="Thumbnail projek game billiard" class="project-thumb"/>
+                </div>
+                <div class="project-body">
+                    <h3>GAME BILLIARD 2D</h3>
+                    <p>Projek game billiard 2D menggunakan Pygame dan Pymunk dengan perhitungan fisika dan sistem skor.</p>
+                    <div class="tag-list">
+                        <span class="tag"><i class="fa-brands fa-python"></i> Python</span>
+                        <span class="tag"><i class="fa-brands fa-python"></i> Pygame</span>
+                        <span class="tag"><i class="fa-brands fa-python"></i> Pymunk</span>
+                    </div>
+                    <a href="#" class="btn btn-secondary">Detail Projek <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </article>
+
+            <!-- KARTU PROJEK 2 -->
+            <article class="card-brutal project-card">
+                <div class="card-header-bar">
+                    <span><i class="fa-solid fa-download"></i> YOUTUBE_DOWNLOADER.EXE</span>
+                    <div class="window-dots"><span></span><span></span><span></span></div>
+                </div>
+                <div class="img-placeholder">
+                    <img src="assets/Screenshot-aplikasi-yt-dlp.png" alt="Thumbnail projek aplikasi youtube downloader" class="project-thumb"/>
+                </div>
+                <div class="project-body">
+                    <h3>YouTube Audio & Video Downloader</h3>
+                    <p>Projek aplikasi untuk mendownload audio dan video dari YouTube dengan antarmuka sederhana.</p>
+                    <div class="tag-list">
+                        <span class="tag"><i class="fa-brands fa-python"></i> Python</span>
+                        <span class="tag"><i class="fa-solid fa-download"></i> yt-dlp</span>
+                        <span class="tag"><i class="fa-brands fa-python"></i> Tkinter</span>
+                    </div>
+                    <a href="#" class="btn btn-secondary">Detail Projek <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </article>
+
+            <!-- KARTU PROJEK 3 -->
+            <article class="card-brutal project-card">
+                <div class="card-header-bar">
+                    <span><i class="fa-solid fa-calculator"></i> KALKULATOR.EXE</span>
+                    <div class="window-dots"><span></span><span></span><span></span></div>
+                </div>
+                <div class="img-placeholder">
+                    <img src="assets/Screenshot-aplikasi-kalkulator.png" alt="Thumbnail projek aplikasi kalkulator" class="project-thumb"/>
+                </div>
+                <div class="project-body">
+                    <h3>Kalkulator Sederhana</h3>
+                    <p>Projek aplikasi kalkulator sederhana dengan antarmuka yang intuitif.</p>
+                    <div class="tag-list">
+                        <span class="tag"><i class="fa-brands fa-python"></i> Python</span>
+                        <span class="tag"><i class="fa-brands fa-python"></i> Custom Tkinter</span>
+                    </div>
+                    <a href="#" class="btn btn-secondary">Detail Projek <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

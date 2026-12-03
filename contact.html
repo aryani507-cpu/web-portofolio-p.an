@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact — [Nama Kamu]</title>
+    <link rel="stylesheet" href="assets/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+</head>
+
+<body>
+    <div id="header-placeholder"></div>
+
+    <!-- KONTEN CONTACT -->
+    <main class="container">
+        <div class="section-head">
+            <h2>Hubungi Saya</h2>
+            <span>✦ CONNECT</span>
+        </div>
+
+        <div class="contact-grid">
+            <!-- INFO KONTAK LANGSUNG -->
+            <div class="card-brutal">
+                <div class="card-header-bar">
+                    <span>DIRECT_INFO</span>
+                    <div class="window-dots"><span></span><span></span><span></span></div>
+                </div>
+                <div class="contact-info">
+                    <h3 style="font-family: var(--font-display); font-size: 1.4rem; margin-bottom: 0.75rem;">
+                        Mari Terhubung ✦
+                    </h3>
+                    <p style="color: var(--muted); font-size: 0.95rem; margin-bottom: 1.5rem;">
+                        Hubungi saya melalui formulir di samping atau gunakan informasi kontak langsung di bawah ini.
+                    </p>
+            
+                    <!-- EMAIL -->
+                    <div style="margin-bottom: 1.5rem;">
+                        <strong style="font-family: var(--font-display); display: block; font-size: 0.85rem;"><i class="fa-solid fa-envelope"></i> EMAIL</strong>
+                        <span id="emailText" style="font-size: 0.95rem;">[aryaniputri1507@gmail.com]</span>
+                        <div style="margin-top: 0.6rem;">
+                            <button type="button" id="copyEmailBtn" class="btn btn-secondary"
+                                style="padding: 0.45rem 0.9rem; font-size: 0.85rem;">
+                                <i class="fa-solid fa-copy"></i> Salin Email
+                            </button>
+                        </div>
+                    </div>
+            
+                    <!-- NO.TELP -->
+                    <div style="margin-bottom: 1.5rem;">
+                        <strong style="font-family: var(--font-display); display: block; font-size: 0.85rem;"><i class="fa-solid fa-phone"></i> NO.TELP</strong>
+                        <span id="phoneText" style="font-size: 0.95rem;">+62 819-◼◼◼◼-4175</span>
+                        <div style="margin-top: 0.6rem;">
+                            <button type="button" id="copyPhoneBtn" class="btn btn-secondary"
+                                style="padding: 0.45rem 0.9rem; font-size: 0.85rem;">
+                                <i class="fa-solid fa-copy"></i> Salin Nomor Telepon
+                            </button>
+                        </div>
+                    </div>
+            
+                    <div>
+                        <strong
+                            style="font-family: var(--font-display); display: block; font-size: 0.85rem; margin-bottom: 0.5rem;">SOSIAL
+                            MEDIA</strong>
+                        <div class="tag-list">
+                            <a href="https://github.com/aryani507-cpu" class="tag" style="text-decoration: none; color: inherit;"><i class="fa-brands fa-github"></i> GitHub ↗</a>
+                        </div>
+                    </div>
+                </div> 
+            </div>
+
+            <!-- FORM PESAN -->
+            <div class="card-brutal">
+                <div class="card-header-bar">
+                    <span>SEND_MESSAGE.FORM</span>
+                    <span>POST</span>
+                </div>
+                <div class="contact-form-card">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nama Lengkap</label>
+                            <input type="text" id="name" name="name" class="form-control"
+                                placeholder="[Masukkan nama kamu]" required />
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Alamat Email</label>
+                            <input type="email" id="email" name="email" class="form-control"
+                                placeholder="[nama@email.com]" required />
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subjek</label>
+                            <input type="text" id="subject" name="subject" class="form-control"
+                                placeholder="[Topik pesan]" required />
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Pesan</label>
+                            <textarea id="message" name="message" class="form-control"
+                                placeholder="[Tulis detail pesanmu di sini...]" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">
+                            Kirim Pesan ✦
+                        </button>
+
+                        <div id="formFeedback" class="form-feedback" role="status"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
